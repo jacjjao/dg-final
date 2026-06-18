@@ -125,5 +125,17 @@ App 的「③ 設定」分頁亦可即時調整模型、溫度、生圖步數與
 - **`torch.cuda.is_available()` 為 False**：torch 裝成了 CPU 版，請依步驟 2 用 CUDA index-url 重裝。
 - **首次生圖很久**：在下載/載入 SD 權重，屬正常；之後會快很多。
 
+## 📸 展示
+
+| 知識庫建立索引 | 問答（含引用來源） |
+|---|---|
+| ![知識庫](assets/screenshots/02_kb_upload.png) | ![問答](assets/screenshots/03_qa_answer.png) |
+
+| 生成示意圖 | 設定分頁 |
+|---|---|
+| ![生圖](assets/screenshots/04_image_gen.png) | ![設定](assets/screenshots/05_settings.png) |
+
+啟動時的狀態列：![狀態列](assets/screenshots/01_status.png)
+
 ## 📄 授權與用途
 本專案為課程作業用途，模型權重各自遵循其原始授權。

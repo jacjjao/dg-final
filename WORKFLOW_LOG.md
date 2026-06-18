@@ -100,6 +100,8 @@ Agent 將題目拆解為模組化架構，並定義資料流與介接格式：
 - Agent 產生 **Gradio** 三分頁介面（知識庫 / 問答+視覺化 / 設定），含狀態列（Ollama 連線、已索引數）。
 - 提供 `scripts/smoke_test.py` 做端到端驗證；附 `samples/` 示範文件。
 - Agent 協助撰寫 `README.md`（架構、執行步驟、疑難排解）與本 `WORKFLOW_LOG.md`。
+- 展示素材已產出：五張操作截圖（知識庫建索引、問答含引用、生成示意圖、設定分頁、狀態列）存於
+  `assets/screenshots/`，並嵌入 `README.md` 的「📸 展示」章節。
 
 **關鍵 Prompt（摘要）**：
 > 「把後端整合成 Gradio App，要有狀態列與『生成示意圖』按鈕；再寫 README 與這份協作紀錄。」
