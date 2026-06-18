@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 專案資料（向量庫、上傳檔、下載的權重快取）
+data/
+*.log
+
+# Hugging Face / torch 快取（若放在專案內）
+.cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 展示影片（檔案大；截圖 assets/*.png 仍可進版控）
+assets/*.mp4
+assets/*.mov

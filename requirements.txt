@@ -1,0 +1,30 @@
+# === DG-Final 依賴清單（已釘選實測可用版本）===
+#
+# 安裝順序很重要（見 README）：
+#   1) pip install -r requirements.txt
+#   2) 最後再裝 CUDA 版 torch（覆蓋掉預設 PyPI 可能帶入的 CPU/不相容版本）：
+#      pip install --force-reinstall torch==2.6.0+cu124 \
+#          --index-url https://download.pytorch.org/whl/cu124
+#
+# 為何 torch 放最後：直接 pip install -r 會從預設 PyPI 解析 torch，
+# 可能把 CUDA 版覆蓋成 CPU/不相容版（torch_cuda.dll 載入失敗）。最後 force-reinstall 最保險。
+
+# --- LLM / RAG ---
+ollama==0.6.2                 # 與本機 Ollama 溝通
+chromadb==1.5.9               # 向量庫（persistent）
+sentence-transformers==5.6.0  # 嵌入模型（bge-m3）
+pypdf==6.13.3                 # PDF 文字擷取
+
+# --- 影像生成（Diffusion）---
+diffusers==0.38.0
+transformers==5.12.1
+accelerate==1.14.0
+peft==0.19.1                  # 掛載 LCM-LoRA 需要
+safetensors==0.8.0
+pillow==12.2.0
+
+# --- App / 介面 ---
+gradio==6.19.0
+
+# --- torch（CUDA 版，最後單獨安裝，見檔頭說明）---
+# pip install --force-reinstall torch==2.6.0+cu124 --index-url https://download.pytorch.org/whl/cu124
